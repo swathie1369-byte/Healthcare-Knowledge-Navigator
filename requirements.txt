@@ -1,0 +1,11 @@
+# Core (runs offline with only numpy: hashing embedder + lexical reranker + extractive answers)
+numpy>=1.26
+pypdf>=4.0
+# API
+fastapi>=0.110
+uvicorn[standard]>=0.29
+python-multipart>=0.0.9
+pydantic>=2.6
+# Production quality (auto-detected when installed / configured)
+anthropic>=0.40            # LLM synthesis: set ANTHROPIC_API_KEY
+sentence-transformers>=3.0 # dense embeddings + cross-encoder reranker
